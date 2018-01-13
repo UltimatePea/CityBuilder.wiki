@@ -7,8 +7,8 @@ This project is a long term project that bears the goal of simulating and creati
 # Principles and Architecture
 
 The game uses Unity Engine, 2017f2. Please use this game engine until we have upgrade plan. The game is broken into several systems. There are currently two systems in the game, the road system and traffic system. More systems will be built as the game gets more complex. You can view the guides of each systems here.
-* [Road System] (systems/road_system.md)
-* [Traffic System] (systems/traffic_system.md)
+* [Road System](systems/road_system.md)
+* [Traffic System](systems/traffic_system.md)
 
 # Code Architecture
 
